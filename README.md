@@ -15,16 +15,20 @@ Preparing dbgen and qgen
 Now you should have `dbgen` and
 `qgen` tools that generate data and queries.
 
+Default C compiler is using clang defined by CC variable.
+
+    make CC=gcc
+
 
 preparing data and queries
 ---------------
 Generate 10G test data
 
-    $ ./benchmark_prepare -d 10
+    $ ./benchmark_prepare.sh -d 10
 
 Generate queries
 
-    $ ./benchmark_prepare -q
+    $ ./benchmark_prepare.sh -q
 
 Importing data and Running the benchmark
 ---------------------

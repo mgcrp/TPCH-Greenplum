@@ -1,0 +1,6 @@
+*.csv
+run*/
+tpch/dbgen/*.o
+tpch/dbgen/*.tbl
+tpch/dbgen/dbgen 
+tpch/dbgen/qgen

@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 
 RESULTS=$1
 HOST=$2
@@ -24,7 +24,7 @@ function benchmark_run() {
 	print_log "preparing TPC-H database"
 
 	# create database, populate it with data and set up foreign keys
-	# psql -h $HOST tpch < dss/tpch-create.sql > $RESULTS/create.log 2> $RESULTS/create.err
+	psql -h $HOST tpch < dss/tpch-create_greenplum.sql > $RESULTS/create.log 2> $RESULTS/create.err
 
 	print_log "  loading data"
 
